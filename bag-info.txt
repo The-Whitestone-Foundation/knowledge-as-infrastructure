@@ -1,0 +1,8 @@
+Source-Organization: The Whitestone Foundation
+Contact-Name: Adam DJ Brett
+Contact-Email: adam@adamdjbrett.com
+External-Description: From Knowledge to Context: Building a Google Open Knowledge Format Pipeline That Feeds a Local, Private MCP. A Whitestone Foundation technical whitepaper by Adam DJ Brett (DOI 10.5281/zenodo.21437712), with its Eleventy site and PDF build.
+External-Identifier: https://github.com/The-Whitestone-Foundation/knowledge-as-infrastructure
+External-Identifier: https://thewhitestonefoundation.org/publications/okf-knowledge-context/
+Bag-Group-Identifier: The Whitestone Foundation
+Bag-Count: 1 of 1
