@@ -28,6 +28,21 @@
   {% endif %}
   <meta property="og:title" content="{{ pageTitle }}">
   <link rel="canonical" href="{{ canonical }}">
+  {# Google Scholar / Zotero (Highwire tags). Required: title, author, date; pdf_url is what
+     Scholar actually indexes — https://computo-journal.org/blog/2026-07-26-google-scholar/ #}
+  <meta name="citation_title" content="{{ pageTitle }}">
+  {% for author in paperData.authors %}
+  <meta name="citation_author" content="{{ author.name }}">
+  {% if author.affiliation %}<meta name="citation_author_institution" content="{{ author.affiliation }}">{% endif %}
+  {% endfor %}
+  {% if paperData.venue.date %}<meta name="citation_publication_date" content="{{ paperData.venue.date }}">{% endif %}
+  <meta name="citation_technical_report_institution" content="{{ site.affiliation }}">
+  <meta name="citation_publisher" content="{{ site.affiliation }}">
+  <meta name="citation_language" content="{{ site.language }}">
+  <meta name="citation_fulltext_html_url" content="{{ canonical }}">
+  {% if paperData.pdf %}<meta name="citation_pdf_url" content="{{ paperData.pdf | absoluteUrl(site.url) }}">{% endif %}
+  {% if paperData.doi %}<meta name="citation_doi" content="{{ paperData.doi }}">{% endif %}
+  {% if pageDescription %}<meta name="citation_abstract" content="{{ pageDescription }}">{% endif %}
   <meta property="og:url" content="{{ canonical }}">
   <meta property="og:image" content="{{ cardImage }}">
   <meta property="og:image:type" content="image/png">

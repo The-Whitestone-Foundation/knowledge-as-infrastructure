@@ -43,6 +43,9 @@ export default {
       name: "Whitestone · Knowledge Futures — A technical whitepaper, Version 3.0",
       date: "2026-07-01"
     },
+    // Google Scholar: citation_pdf_url must resolve 200 application/pdf without auth.
+    pdf: `${pathPrefix}/knowledge-as-infrastructure.pdf`,
+    doi: "10.5281/zenodo.21437712",
     katex: false
   },
   navigation: [
