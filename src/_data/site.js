@@ -27,7 +27,7 @@ export default {
   // Rendered by _includes/layouts/post.njk as the paper header: byline, buttons, venue.
   paperDefaults: {
     authors: [
-      { name: "Adam DJ Brett", affiliation: "The Whitestone Foundation" }
+      { name: "Adam DJ Brett", url: "https://thewhitestonefoundation.org/team/adam-dj-brett/", affiliation: "The Whitestone Foundation" }
     ],
     // TODO: replace the "#" placeholders with real destinations. Buttons render
     // in this order; delete any that don't apply. Icons exist for paper, pdf,

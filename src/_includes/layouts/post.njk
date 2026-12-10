@@ -9,13 +9,14 @@ layout: layouts/base.njk
 <main aria-label="Content" data-pagefind-body>
   <div class="container">
     <article itemscope itemtype="http://schema.org/BlogPosting">
+      <meta itemprop="image" content="{{ site.cardImage | absoluteUrl(site.url) }}">
       <header class="header">
         <h1 itemprop="name headline">{{ title or site.title }}</h1>
         {% if paperData.authors and paperData.authors.length %}
           <h2>
-            <span itemprop="author">
+            <span>
               {% for author in paperData.authors %}
-                <a href="{{ author.url or ((page.url or '/') ~ '#') }}">{{ author.name }}</a>{% if author.contribution %}<sup><small>*</small></sup>{% endif %}
+                <span itemprop="author" itemscope itemtype="http://schema.org/Person"><a itemprop="url" href="{{ author.url or ((page.url or '/') ~ '#') }}"><span itemprop="name">{{ author.name }}</span></a></span>{% if author.contribution %}<sup><small>*</small></sup>{% endif %}
                 {% if author.affiliation %}<br><em>{{ author.affiliation }}</em>{% endif %}{% if not loop.last %}, {% endif %}
               {% endfor %}
             </span>
